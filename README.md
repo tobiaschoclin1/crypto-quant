@@ -12,13 +12,8 @@ Sistema de trading cuantitativo para criptomonedas con análisis técnico en tie
 
 ## 🚀 Deployment
 
-**Plataforma:** Render  
-**URL:** https://crypto-quant-pro.onrender.com
-
-### Keep-Alive (Evitar que se duerma)
-
-**UptimeRobot:** Monitor cada 5 min → `/analisis?symbol=BTCUSDT`  
-**Cron-job.org:** Monitor offset 2 min → `/analisis?symbol=ETHUSDT`
+**Plataforma:** Azure App Service (Linux, plan Free, región brazilsouth)  
+**URL:** https://crypto-quant-tobias.azurewebsites.net
 
 ## 💻 Uso Local
 
